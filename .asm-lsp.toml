@@ -1,0 +1,10 @@
+[default_config]
+version = "0.10.0"
+assembler = "nasm"
+instruction_set = "arm64"
+
+[[project]]
+path = "/Users/27prestona/code/asm/"
+version = "0.10.0"
+assembler = "nasm"
+instruction_set = "arm64"
